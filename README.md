@@ -22,6 +22,10 @@ Below is a summary of the topics covered in this repository:
 
 5. **Lists & Operations** (`exercise-intro-to-lists.ipynb`)
    - List creation, indexing, slicing, and built-in list methods.
+6. **Functions** (`exercise-functions.ipynb`)
+   * Defining and calling reusable functions, passing parameters, and returning values.
+7. **Syntax, Variables & Numbers** (`exercise-syntax-variables-and-numbers.ipynb`)
+   * Basic Python syntax, variable assignments, numeric data types, and arithmetic operations.
 
 ---
 
